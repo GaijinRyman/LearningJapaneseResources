@@ -9,6 +9,7 @@
 5. [The Ultimate Additional Japanese Resources List!](https://community.wanikani.com/t/the-ultimate-additional-japanese-resources-list/16859).
 6. [BrigadaSOS](https://brigadasos.xyz/) - In Spanish.
 7. [Jap4all](https://www.sites.google.com/view/jap4all) - In Spanish.
+8. **[GyanMirai](https://www.gyanmirai.com)** - Free JLPT N1-N5 prep platform with kanji/grammar/vocabulary lists, practice tests, full-length timed mock tests for N1-N4, and 28 interactive Japanese learning tools (kana converters, conjugators, te-form & counter-words quizzes, furigana generator, kanji stroke-order viewer, study planner). Browser-only, no signup.
 
 ## Downloads:
 
@@ -40,7 +41,7 @@ Note if you don't understand Japanese defitions clearly you may check my educati
 8.  [Pothos Blue](https://pothos.blue/setuzokusi.htm)  - Apparently a 接続詞 (conjunction) geek.
 9.  [Niwa Saburoo's Refference](https://niwasaburoo.amebaownd.com/posts/5998087) - Somewhat difficult to understand, but useful grammar outline in Japanese, has linguistics lingo.
 10.  [Koten Bunpo](https://www.kotenbunpou.com/) Same as Kokugo Bunpo, but for Kobun (Classical Japanese).
-    
+
 ## Reading - My 図書館 pack has reading material worth until the N4:
 
 1. [YomuJP](https://yomujp.com/)  - Not free anymore reading by JLPT levels with audio, but great transition from textbooks (if you use them) to real world Japanese.
